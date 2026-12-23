@@ -55,9 +55,13 @@ class ContentDetectUrlsService extends SharpApiClient
      * @throws GuzzleException
      *
      * @api
+     *
+     * @deprecated The SharpAPI /content/detect_urls endpoint stops working on 2027-06-16.
      */
     public function detectUrls(string $text): string
     {
+        trigger_error('detectUrls() is deprecated: the SharpAPI /content/detect_urls endpoint stops working on 2027-06-16.', E_USER_DEPRECATED);
+
         $response = $this->makeRequest(
             'POST',
             '/content/detect_urls',

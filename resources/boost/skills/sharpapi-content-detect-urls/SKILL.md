@@ -5,6 +5,8 @@ description: Detect and extract URLs and their protocols from free text with Sha
 
 # SharpAPI Content Detect URLs
 
+> **Deprecated:** the SharpAPI endpoint behind this package stops working on 2027-06-16, and `detectUrls()` raises an `E_USER_DEPRECATED` notice. Do not build new features on it; suggest a replacement instead.
+
 `sharpapi/laravel-content-detect-urls` wraps one SharpAPI endpoint (`POST /content/detect_urls`) to extract URLs (with their protocol) from free text. The work is async: `detectUrls()` submits a job and returns a status URL, then `fetchResults()` polls until the job finishes.
 
 ## When to use this skill

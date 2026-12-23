@@ -2,6 +2,11 @@
 
 All notable changes to `laravel-content-detect-urls` will be documented in this file.
 
+## v1.2.0 - 2026-12-23
+
+- Deprecated `detectUrls()`: the SharpAPI endpoint stops working on 2027-06-16. Calls now raise an `E_USER_DEPRECATED` notice.
+- Docs: added a Links section with the product page, related APIs and the company behind SharpAPI.
+
 ## v1.1.0 - 2026-09-24
 
 - Added a Laravel Boost skill (`resources/boost/skills/sharpapi-content-detect-urls/SKILL.md`) so AI agents can discover the async submit/`fetchResults()` flow, the queued-job recipe, result shape and testing approach.
